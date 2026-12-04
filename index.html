@@ -374,6 +374,18 @@
             display: block;
         }
 
+        .pub-thumb-ph {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(26,122,82,0.14), rgba(14,102,85,0.30));
+            color: var(--accent);
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 800;
+            font-size: 1.15rem;
+            letter-spacing: 0.04em;
+        }
+
         .pub-card:hover .pub-thumb {
             transform: scale(1.04) rotate(-1deg);
             box-shadow: var(--shadow-lg);
@@ -1013,9 +1025,45 @@
 
                 <!-- ── PREPRINTS ── -->
 
-                <!-- 6. Nsanku -->
+                <!-- NEW: MRI -->
                 <div class="pub-card reveal">
                     <div class="pub-num">06</div>
+                    <div class="pub-thumb pub-thumb-ph" role="img" aria-label="MRI">MRI</div>
+                    <div class="pub-body">
+                        <h3>Benchmarking CNNs, Vision Transformers, and Foundation Models for Explainable Brain Tumor MRI Classification: Calibration, Decision Analysis, and External Validation <span class="preprint-tag tag-preprint">Preprint · Under Review</span></h3>
+                        <p class="pub-authors"><strong>Akwasi Asare</strong></p>
+                        <p class="pub-venue">arXiv:2611.11793, 2026 · Under review at Scientific Reports (Springer)</p>
+                        <p class="pub-summary">Benchmarks six architectures (CNNs, vision transformers and foundation models) for four-class brain tumor MRI classification, and finds that 36% of test images had near-duplicates in the training data. Internal accuracy barely separated the models, whereas a duplicate-filtered external test did, with accuracy ranging from 77.6% to 95.0%.</p>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/abs/2611.11793" class="pub-link primary" target="_blank">arXiv</a>
+                            <a href="https://arxiv.org/pdf/2611.11793" class="pub-link" target="_blank">PDF</a>
+                            <a href="https://doi.org/10.48550/arXiv.2611.11793" class="pub-link" target="_blank">DOI</a>
+                        </div>
+                    </div>
+                    <div class="pub-year">2026</div>
+                </div>
+
+                <!-- NEW: GI -->
+                <div class="pub-card reveal">
+                    <div class="pub-num">07</div>
+                    <div class="pub-thumb pub-thumb-ph" role="img" aria-label="GI">GI</div>
+                    <div class="pub-body">
+                        <h3>Accuracy Is Not Enough: An Efficiency- and Statistics-Aware Benchmark of ResNet50 and Vision Transformer for Explainable Multi-Class Gastrointestinal Diseases Classification <span class="preprint-tag tag-preprint">Preprint</span></h3>
+                        <p class="pub-authors"><strong>Akwasi Asare</strong></p>
+                        <p class="pub-venue">arXiv:2610.33965, 2026</p>
+                        <p class="pub-summary">A controlled benchmark of ResNet50 and ViT-B/16 for eight-class GI endoscopy classification. Accuracy was statistically equivalent (92.1% vs 91.7%), but ResNet50 was far cheaper to run, and shortcut learning and domain shift mattered more than architecture choice, making an efficient CNN a defensible default for resource-constrained screening.</p>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/abs/2610.33965" class="pub-link primary" target="_blank">arXiv</a>
+                            <a href="https://arxiv.org/pdf/2610.33965" class="pub-link" target="_blank">PDF</a>
+                            <a href="https://doi.org/10.48550/arXiv.2610.33965" class="pub-link" target="_blank">DOI</a>
+                        </div>
+                    </div>
+                    <div class="pub-year">2026</div>
+                </div>
+
+                <!-- 6. Nsanku -->
+                <div class="pub-card reveal">
+                    <div class="pub-num">08</div>
                     <img src="assets/nsanku.png" alt="Nsanku LLM Translation" class="pub-thumb">
                     <div class="pub-body">
                         <h3>Nsanku: Evaluating Zero-Shot Translation Performance of LLMs for Ghanaian Languages <span class="preprint-tag tag-preprint">Preprint</span></h3>
@@ -1031,7 +1079,7 @@
 
                 <!-- 7. Ayoo -->
                 <div class="pub-card reveal">
-                    <div class="pub-num">07</div>
+                    <div class="pub-num">09</div>
                     <img src="assets/ayoo.png" alt="Ayoo Music Dataset" class="pub-thumb">
                     <div class="pub-body">
                         <h3>Ayoo: A Multilingual Multimodal Music Information Retrieval Dataset for Ghana Music Award Videos <span class="preprint-tag tag-preprint">Preprint</span></h3>
@@ -1047,7 +1095,7 @@
 
                 <!-- 8. GhanaNLP Parallel Corpora -->
                 <div class="pub-card reveal">
-                    <div class="pub-num">08</div>
+                    <div class="pub-num">10</div>
                     <img src="assets/ghananlp1.png" alt="GhanaNLP Parallel Corpora" class="pub-thumb">
                     <div class="pub-body">
                         <h3>GhanaNLP Parallel Corpora: Comprehensive Multilingual Resources for Low-Resource Ghanaian Languages <span class="preprint-tag tag-preprint">Preprint</span></h3>
@@ -1063,7 +1111,7 @@
 
                 <!-- 9. TransUNet-GradCAM Foot Ulcer -->
                 <div class="pub-card reveal">
-                    <div class="pub-num">09</div>
+                    <div class="pub-num">11</div>
                     <img src="assets/footulcer.png" alt="TransUNet-GradCAM Foot Ulcer" class="pub-thumb">
                     <div class="pub-body">
                         <h3>TransUNet-GradCAM: A Hybrid Transformer-U-Net with Self-Attention and Explainable Visualizations for Foot Ulcer Segmentation <span class="preprint-tag tag-preprint">Preprint</span></h3>
@@ -1079,7 +1127,7 @@
 
                 <!-- 10. PerceptronCARE -->
                 <div class="pub-card reveal">
-                    <div class="pub-num">10</div>
+                    <div class="pub-num">12</div>
                     <img src="assets/perceptroncare.png" alt="PerceptronCARE" class="pub-thumb">
                     <div class="pub-body">
                         <h3>PerceptronCARE: A Deep Learning-Based Intelligent Teleophthalmology Application for Diabetic Retinopathy Diagnosis <span class="preprint-tag tag-preprint">Preprint</span></h3>
@@ -1096,7 +1144,7 @@
 
                 <!-- 11. Edge DR -->
                 <div class="pub-card reveal">
-                    <div class="pub-num">11</div>
+                    <div class="pub-num">13</div>
                     <img src="assets/edge_dr.png" alt="Edge DR Deployment" class="pub-thumb">
                     <div class="pub-body">
                         <h3>Deploying and Evaluating Multiple Deep Learning Models on Edge Devices for Diabetic Retinopathy Detection <span class="preprint-tag tag-preprint">Preprint</span></h3>
@@ -1113,7 +1161,7 @@
 
                 <!-- 12. Ndwom -->
                 <div class="pub-card reveal">
-                    <div class="pub-num">12</div>
+                    <div class="pub-num">14</div>
                     <img src="assets/ndwom.png" alt="Ndwom Music Dataset" class="pub-thumb">
                     <div class="pub-body">
                         <h3>Ndwom: A Multimodal Music Information Retrieval Dataset for Akan Musical Videos <span class="preprint-tag tag-preprint">Preprint</span></h3>
